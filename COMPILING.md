@@ -205,10 +205,9 @@ Android builds are available in the following independent profiles:
 | `qt5-play-store` | 5.15.2 | Release AAB | 17 | r21d (21.0.6113669) | 36.0.0 | Android 16 / API 36 | API 27-31 |
 | `qt6` | 6.10.2 | One APK per ABI, ZIPped | 17 | r27d (27.3.13750724) | 36.0.0 | Android 16 / API 36 | API 28-36 |
 
-To match the GitHub build, check `.github/autobuild/android-dependencies_qt5.sh`
-for the Qt, Android SDK, NDK, build tools and aqtinstall versions. The autobuild
-uses this file both to install dependencies and to key the dependency cache;
-update the versions there rather than in `android.sh`.
+Each profile's versions are set in its `.github/autobuild/android-dependencies_*.sh`
+file. The autobuild uses these files to install dependencies and to key the
+dependency cache; update the versions there rather than in `android.sh`.
 
 Local builds take the package ID from `JAMULUS_ANDROID_PACKAGE_NAME` (environment
 or settings file). If it is unset, `tools/android-build.sh` uses
